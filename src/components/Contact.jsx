@@ -1,4 +1,12 @@
-import { MapPin, Phone, Mail, Instagram, Clock } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock } from 'lucide-react';
+
+const InstagramIcon = ({ size = 18, color = 'currentColor' }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+    <circle cx="12" cy="12" r="4"/>
+    <circle cx="17.5" cy="6.5" r="1" fill={color} stroke="none"/>
+  </svg>
+);
 import { useRef, useEffect } from 'react';
 
 export default function Contact() {
@@ -127,7 +135,7 @@ export default function Contact() {
                   href: 'mailto:contact@whiterabbittattoo.com',
                 },
                 {
-                  icon: <Instagram size={18} color="#cfa36f" />,
+                  icon: <InstagramIcon size={18} color="#cfa36f" />,
                   label: 'Instagram',
                   value: '@whiterabbittattoo',
                   href: 'https://instagram.com',

@@ -1,5 +1,11 @@
 import { useEffect, useRef } from 'react';
-import { Instagram } from 'lucide-react';
+const InstagramIcon = ({ size = 16, color = 'currentColor' }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+    <circle cx="12" cy="12" r="4"/>
+    <circle cx="17.5" cy="6.5" r="1" fill={color} stroke="none"/>
+  </svg>
+);
 
 const artists = [
   {
@@ -276,7 +282,7 @@ export default function Artists() {
                   onMouseEnter={e => e.currentTarget.style.color = artist.color}
                   onMouseLeave={e => e.currentTarget.style.color = 'rgba(255,255,255,0.3)'}
                 >
-                  <Instagram size={16} />
+                  <InstagramIcon size={16} />
                 </button>
               </div>
             </div>
