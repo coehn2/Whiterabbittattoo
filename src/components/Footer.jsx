@@ -1,4 +1,12 @@
-import { Instagram, Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin } from 'lucide-react';
+
+const InstagramIcon = ({ size = 15, color = 'currentColor' }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+    <circle cx="12" cy="12" r="4"/>
+    <circle cx="17.5" cy="6.5" r="1" fill={color} stroke="none"/>
+  </svg>
+);
 
 const links = [
   { label: 'Home', id: 'home' },
@@ -110,7 +118,7 @@ export default function Footer() {
                 e.currentTarget.style.borderColor = 'rgba(255,255,255,0.08)';
               }}
             >
-              <Instagram size={15} />
+              <InstagramIcon size={15} />
               @whiterabbittattoo
             </a>
           </div>
