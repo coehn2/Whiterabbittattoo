@@ -87,7 +87,7 @@ export default function StickyBookingCTA() {
             letterSpacing: '0.04em',
             marginBottom: '2px',
           }}>
-            Limited Spots Available
+            Ready for your tattoo?
           </div>
           <button
             onClick={() => document.getElementById('booking')?.scrollIntoView({ behavior: 'smooth' })}
@@ -106,7 +106,7 @@ export default function StickyBookingCTA() {
               transition: 'color 0.2s',
             }}
           >
-            Book your session →
+            Request a tattoo →
           </button>
         </div>
       </div>

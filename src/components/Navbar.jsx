@@ -106,7 +106,7 @@ export default function Navbar() {
               onMouseEnter={e => e.target.style.opacity = '0.85'}
               onMouseLeave={e => e.target.style.opacity = '1'}
             >
-              Book Now
+              Request a Tattoo
             </button>
           </div>
 
@@ -178,7 +178,7 @@ export default function Navbar() {
               fontFamily: 'Inter, sans-serif',
             }}
           >
-            Book Your Session
+            Request a Tattoo
           </button>
         </div>
       </div>
