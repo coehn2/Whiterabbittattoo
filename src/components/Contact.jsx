@@ -119,14 +119,14 @@ export default function Contact() {
                 {
                   icon: <MapPin size={18} color="#cfa36f" />,
                   label: 'Address',
-                  value: '123 Main Street\nYour City, State 00000',
-                  href: null,
+                  value: '2573 Airport Rd B\nColorado Springs, CO 80910',
+                  href: 'https://maps.google.com/?q=2573+Airport+Rd+B,+Colorado+Springs,+CO+80910',
                 },
                 {
                   icon: <Phone size={18} color="#cfa36f" />,
                   label: 'Phone',
-                  value: '(XXX) XXX-XXXX',
-                  href: 'tel:+15555555555',
+                  value: '(719) 220-4325',
+                  href: 'tel:+17192204325',
                 },
                 {
                   icon: <Mail size={18} color="#cfa36f" />,
@@ -353,13 +353,13 @@ export default function Contact() {
                     fontFamily: 'Inter, sans-serif',
                     letterSpacing: '0.1em',
                     marginTop: '2px',
-                  }}>123 Main Street</div>
+                  }}>2573 Airport Rd B, Colorado Springs</div>
                 </div>
               </div>
 
               {/* Get Directions button */}
               <a
-                href="https://maps.google.com"
+                href="https://maps.google.com/?q=2573+Airport+Rd+B,+Colorado+Springs,+CO+80910"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

@@ -44,6 +44,24 @@ const artists = [
     color: '#d4a574',
     years: '7 yrs',
   },
+  {
+    name: 'Bunny',
+    initials: 'B',
+    specialty: 'Fine Line Artist',
+    styles: ['Fine Line', 'Minimalist', 'Illustrative'],
+    bio: 'Bunny\'s delicate fine line work is precise and timeless. Specializing in minimalist and illustrative pieces with a soft, artistic touch.',
+    color: '#c4956a',
+    years: '4 yrs',
+  },
+  {
+    name: 'Samantha',
+    initials: 'S',
+    specialty: 'Realism & Color',
+    styles: ['Realism', 'Color', 'Custom'],
+    bio: 'Samantha brings a painter\'s eye to every tattoo. Her realistic and full-color pieces are rich in depth and made to stand the test of time.',
+    color: '#e0a060',
+    years: '6 yrs',
+  },
 ];
 
 export default function Artists() {
