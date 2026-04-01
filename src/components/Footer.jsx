@@ -17,23 +17,6 @@ const links = [
   { label: 'Contact', id: 'contact' },
 ];
 
-// Mini tattoo art for Instagram preview tiles
-const MiniArt = ({ type }) => {
-  const arts = {
-    a: <><circle cx="30" cy="30" r="20" fill="none" stroke="#cfa36f" strokeWidth="0.8" opacity="0.7" /><circle cx="30" cy="30" r="10" fill="none" stroke="#cfa36f" strokeWidth="0.8" opacity="0.5" /></>,
-    b: <><path d="M30 10 L50 50 L10 50 Z" fill="none" stroke="#cfa36f" strokeWidth="0.8" opacity="0.7" /></>,
-    c: <><path d="M30 15 C40 15 48 23 48 33 C48 46 30 58 30 58 C30 58 12 46 12 33 C12 23 20 15 30 15Z" fill="rgba(207,163,111,0.2)" stroke="#cfa36f" strokeWidth="0.8" opacity="0.7" /></>,
-    d: <><circle cx="30" cy="30" r="18" fill="none" stroke="#cfa36f" strokeWidth="0.6" strokeDasharray="3 2" opacity="0.6" /><circle cx="30" cy="30" r="8" fill="rgba(207,163,111,0.2)" /></>,
-    e: <><path d="M30 12 L37 26 L52 28 L41 39 L44 54 L30 47 L16 54 L19 39 L8 28 L23 26Z" fill="none" stroke="#cfa36f" strokeWidth="0.8" opacity="0.7" /></>,
-    f: <><path d="M15 15 L45 15 L45 45 L15 45 Z" fill="none" stroke="#cfa36f" strokeWidth="0.8" opacity="0.5" /><path d="M20 30 L40 30 M30 20 L30 40" stroke="#cfa36f" strokeWidth="1" opacity="0.7" /></>,
-  };
-  return (
-    <svg viewBox="0 0 60 60" width="100%" height="100%">
-      <rect width="60" height="60" fill="transparent" />
-      {arts[type]}
-    </svg>
-  );
-};
 
 export default function Footer() {
   const scrollTo = (id) => {
@@ -177,8 +160,8 @@ export default function Footer() {
             </h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
               {[
-                { icon: <MapPin size={14} />, text: '123 Main Street, Your City' },
-                { icon: <Phone size={14} />, text: '(XXX) XXX-XXXX', href: 'tel:+15555555555' },
+                { icon: <MapPin size={14} />, text: '2573 Airport Rd B, Colorado Springs, CO 80910', href: 'https://maps.google.com/?q=2573+Airport+Rd+B,+Colorado+Springs,+CO+80910' },
+                { icon: <Phone size={14} />, text: '(719) 220-4325', href: 'tel:+17192204325' },
                 { icon: <Mail size={14} />, text: 'contact@whiterabbittattoo.com', href: 'mailto:contact@whiterabbittattoo.com' },
               ].map(({ icon, text, href }) => (
                 <div key={text} style={{ display: 'flex', gap: '10px', alignItems: 'flex-start' }}>
@@ -203,7 +186,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Instagram preview tiles */}
+          {/* Instagram */}
           <div>
             <h4 style={{
               fontFamily: 'Inter, sans-serif',
@@ -214,60 +197,49 @@ export default function Footer() {
               marginBottom: '1.5rem',
               fontWeight: 600,
             }}>
-              Instagram
+              Follow Us
             </h4>
-            <div style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(3, 1fr)',
-              gap: '4px',
-            }}>
-              {['a', 'b', 'c', 'd', 'e', 'f'].map(type => (
-                <div
-                  key={type}
-                  style={{
-                    aspectRatio: '1',
-                    background: 'linear-gradient(135deg, #141414, #1e1e1e)',
-                    border: '1px solid rgba(207,163,111,0.08)',
-                    borderRadius: '3px',
-                    overflow: 'hidden',
-                    cursor: 'pointer',
-                    transition: 'all 0.2s',
-                    padding: '2px',
-                  }}
-                  onMouseEnter={e => {
-                    e.currentTarget.style.borderColor = 'rgba(207,163,111,0.4)';
-                    e.currentTarget.style.transform = 'scale(1.04)';
-                  }}
-                  onMouseLeave={e => {
-                    e.currentTarget.style.borderColor = 'rgba(207,163,111,0.08)';
-                    e.currentTarget.style.transform = 'scale(1)';
-                  }}
-                >
-                  <MiniArt type={type} />
-                </div>
-              ))}
-            </div>
             <a
-              href="https://instagram.com"
+              href="https://instagram.com/whiterabbittattoo"
               target="_blank"
               rel="noopener noreferrer"
               style={{
-                display: 'block',
-                textAlign: 'center',
-                marginTop: '8px',
-                fontSize: '0.65rem',
-                color: 'rgba(207,163,111,0.5)',
-                fontFamily: 'Inter, sans-serif',
-                letterSpacing: '0.1em',
-                textTransform: 'uppercase',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '10px',
+                color: 'rgba(255,255,255,0.6)',
                 textDecoration: 'none',
-                transition: 'color 0.2s',
+                fontSize: '0.85rem',
+                fontFamily: 'Inter, sans-serif',
+                letterSpacing: '0.04em',
+                padding: '0.75rem 1.1rem',
+                border: '1px solid rgba(207,163,111,0.15)',
+                borderRadius: '3px',
+                transition: 'all 0.25s',
               }}
-              onMouseEnter={e => e.target.style.color = '#cfa36f'}
-              onMouseLeave={e => e.target.style.color = 'rgba(207,163,111,0.5)'}
+              onMouseEnter={e => {
+                e.currentTarget.style.color = '#cfa36f';
+                e.currentTarget.style.borderColor = 'rgba(207,163,111,0.4)';
+                e.currentTarget.style.background = 'rgba(207,163,111,0.05)';
+              }}
+              onMouseLeave={e => {
+                e.currentTarget.style.color = 'rgba(255,255,255,0.6)';
+                e.currentTarget.style.borderColor = 'rgba(207,163,111,0.15)';
+                e.currentTarget.style.background = 'transparent';
+              }}
             >
-              Follow us ↗
+              <InstagramIcon size={16} />
+              @whiterabbittattoo
             </a>
+            <p style={{
+              marginTop: '0.75rem',
+              fontSize: '0.72rem',
+              color: 'rgba(255,255,255,0.25)',
+              fontFamily: 'Inter, sans-serif',
+              lineHeight: 1.6,
+            }}>
+              See our latest work and<br />behind-the-scenes content.
+            </p>
           </div>
         </div>
 
