@@ -183,7 +183,7 @@ export default function Booking() {
         }}>
           {[
             { step: '01', label: 'Submit Request', desc: 'Share your idea & reference images' },
-            { step: '02', label: 'Artist Review', desc: 'We'll reach out within 24 hours' },
+            { step: '02', label: 'Artist Review', desc: "We'll reach out within 24 hours" },
             { step: '03', label: 'Book Session', desc: 'Confirm date & deposit to secure' },
           ].map(({ step, label, desc }) => (
             <div key={step} style={{
